@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "nitro-ui-core": "0.3.0",
+    "nitro-ui-renderer": "0.3.0",
+    "nitro-ui-cli": "0.3.0",
+    "react": "19.3.0",
+    "nitro-audio": "git+ssh://git@github.com/sadbytes/nitro-audio.git#43867a9969da6d1e6ba87932b88d8656bc01046c"
+  },
+  "workspaces": [
+    "Modules/*"
+  ],
+  "name": "badapple",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "nitro-ui prepare",
+    "start": "nitro-ui start",
+    "ios": "nitro-ui ios",
+    "android": "nitro-ui android",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}
